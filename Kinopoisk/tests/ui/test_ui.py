@@ -130,5 +130,4 @@ class TestFilmPage:
             assert film_page.is_poster_visible(), "Постер не отображается"
 
         with allure.step("Проверить видимость рейтинга"):
-            # Рейтинг может подгружаться с задержкой, но обычно есть
-            assert film_page.is_rating_visible() or film_page.is_title_visible()
+            assert film_page.is_rating_visible(), "Рейтинг не отображается"
